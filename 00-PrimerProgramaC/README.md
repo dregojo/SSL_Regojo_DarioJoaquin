@@ -1,0 +1,1 @@
+Este es mi subdirectorio del TP0. Aqui se va a desarrollar un programa muy sencillo en lenguaje C como introduccion a la cursada.
